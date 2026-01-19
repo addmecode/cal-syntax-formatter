@@ -1,0 +1,25 @@
+{
+  "name": "cal-syntax-formatter",
+  "displayName": "cal-syntax-formatter",
+  "description": "",
+  "version": "0.0.1",
+  "engines": {
+    "vscode": "^1.108.1"
+  },
+  "categories": [
+    "Programming Languages"
+  ],
+  "contributes": {
+    "languages": [{
+      "id": "cal",
+      "aliases": ["C/AL", "cal"],
+      "extensions": [".cal"],
+      "configuration": "./language-configuration.json"
+    }],
+    "grammars": [{
+      "language": "cal",
+      "scopeName": "source.cal",
+      "path": "./syntaxes/cal.tmLanguage.json"
+    }]
+  }
+}
